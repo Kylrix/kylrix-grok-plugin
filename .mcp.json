@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kylrix": {
+      "type": "http",
+      "url": "https://kylrix.tech/mcp"
+    }
+  }
+}
